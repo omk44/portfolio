@@ -1,148 +1,188 @@
-// This is your data file. 
-// Whenever you want to add a new project, certificate, or experience, just update this file.
-// The website will automatically update with the new data.
+// Central data configuration for Om Kapadiya's Portfolio
 
 export const personalInfo = {
-    name: "Om",
-    title: "Software Engineer | ML & .NET Enthusiast",
-    subtitle: "Crafting digital experiences for the future.",
-    description: "I am a 7th-semester student at Dharmsinh Desai University on a forward-looking path to becoming a top-tier software engineer. I specialize in Python and full-stack .NET Core development (WebAPI), building robust, clean systems. I have a deep passion for Machine Learning, and while my core focus is software development, I also have a keen interest in System Design and DevOps.",
-    email: "omkapadiya34@gmail.com",
-    github: "https://github.com/omk44",
-    linkedin: "https://www.linkedin.com/in/om-kapadiya-58423b287/",
-    resumeUrl: "/resume.pdf", // Put your resume.pdf in the 'public' folder
-    imageUrl: "/oms.jpeg" // Add your photo here
+  monogram: "OK",
+  firstName: "Om",
+  fullName: "Om Kapadiya",
+  eyebrow: "SOFTWARE ENGINEER",
+  roles: [
+    "Software Engineer",
+    "Backend Developer",
+    "ML & .NET Enthusiast",
+    "Full-Stack Builder",
+  ],
+  bio: "8th-semester Computer Engineering student at Dharmsinh Desai University, building scalable systems with Python, .NET Core, and Machine Learning.",
+  aboutLong:
+    "I specialize in Python and full-stack .NET Core development (WebAPI), building robust, clean systems. I have a deep passion for Machine Learning, and while my core focus is software development, I also have a keen interest in System Design and DevOps.",
+  email: "omkapadiya34@gmail.com",
+  github: "https://github.com/omk44",
+  linkedin: "https://www.linkedin.com/in/om-kapadiya-58423b287/",
+  resumeUrl: "/master_resume_om.pdf",
+  imageUrl: "/oms.jpeg",
+  location: "Gujarat, India",
 };
 
-export const skills = [
-    'JavaScript (ES6+)', 'React.js', 'Next.js', 'Node.js',
-    'SqLite', 'PostgreSQL', 'Docker', '.NET Core', '.net framework', 'C#', 'java', 'Django', 'Python',
-    'Git/Github', 'GitLab',
-    // Add new skills here
+export const experiences = [
+  {
+    role: "Software Developer Intern",
+    company: "Arishti DEV",
+    duration: "May 2025 — Dec 2025",
+    location: "8 Months",
+    certificateUrl: "/arishti_intern.pdf",
+    points: [
+      "Engineered the interactive frontend and core logic for Advance Cyber Kiosk Plus, a digital forensic solution used by NFSU to scan mobile devices and USB storage for cyber threats.",
+      "Developed the kiosk application using Qt Framework (QML & C++) and architected real-time, bi-directional client-server communication with a .NET backend utilizing WebSockets.",
+      "Facilitated automated threat analysis modules to identify malicious applications and generate secure, tamper-proof forensic reports for institutional use.",
+    ],
+    tags: ["C++", "Qt / QML", ".NET Core", "WebSockets", "Digital Forensics"],
+  },
 ];
 
 export const projects = [
-    {
-        title: "Aegis (CVE-Based Host Vulnerability Scanner)",
-        desc: "A vulnerability scanner with real-time notifications via Celery and Redis. Uses ML-based anomaly detection to secure hosts.",
-        tags: ["Python", "Django", "Celery", "Redis", "ML", "Docker"],
-        color: "rgba(99, 102, 241, 0.2)",
-        liveLink: "",
-        localSetup: true,
-        sourceLink: "https://github.com/omk44/Automated-CVE-based-Host-Vulnerability-Scanner", // Add your GitHub repository link here
-        imageUrl: "/Aegis.png" // Add your image to public/ folder and reference it here, e.g. "/aegis.png"
-    },
-    {
-        title: "LedgerLink",
-        desc: "Smart handling system for local shops. Manages daily customer transactions by scanning unique IDs and sends email receipts automatically.",
-        tags: [".NET Core", "MVC", "PostgreSQL", "C#"],
-        color: "rgba(236, 72, 153, 0.2)",
-        liveLink: "http://ledgerlink-live.eba-npdv9dat.ap-south-1.elasticbeanstalk.com/", // Add live link if available, otherwise it will just show Source
-        sourceLink: "https://github.com/omk44/LedgerLink",
-        imageUrl: "/LedgerLink.png" // Add your image to public/ folder and reference it here, e.g. "/ledgerlink.png"
-    },
-    {
-        title: "OptiDoc",
-        desc: "Scalable MERN-stack booking system designed for high-traffic multi-specialist and government hospitals. Features real-time notifications, a comprehensive admin dashboard for managing staff and appointments, and dedicated doctor portals.",
-        tags: ["MERN", "MongoDB", "Express.js", "React", "Node.js", "Real-Time"],
-        color: "rgba(139, 92, 246, 0.2)",
-        liveLink: "https://opti-doc-n5wb-9x7zb50yv-omk44s-projects.vercel.app",
-        sourceLink: "https://github.com/omk44/OptiDoc", // Add your GitHub repository link here
-        imageUrl: "/OptiDoc.png" // Add your image to public/ folder and reference it here, e.g. "/optidoc.png"
-    }
+  {
+    id: "aegis",
+    title: "Aegis",
+    badgeLabel: "AEGIS SCANNER",
+    subtitle: "CVE-Based Host Vulnerability Scanner",
+    desc: "An automated host vulnerability scanner with real-time notifications via Celery and Redis, combining deterministic CVSS mapping with Isolation Forest ML-based behavioral anomaly detection to secure hosts.",
+    tags: ["Python", "Django", "Celery", "Redis", "Isolation Forest", "Docker"],
+    liveLink: "",
+    localSetup: true,
+    sourceLink: "https://github.com/omk44/Automated-CVE-based-Host-Vulnerability-Scanner",
+    imageUrl: "/Aegis.png",
+    iconType: "shield",
+  },
+  {
+    id: "ledgerlink",
+    title: "LedgerLink",
+    badgeLabel: "LEDGERLINK",
+    subtitle: "Smart Shop & Receipt Automation",
+    desc: "Smart handling system for local shops that manages daily customer transactions by scanning unique IDs, tracking balances cleanly, and sending automated email receipts.",
+    tags: [".NET Core", "C#", "MVC", "PostgreSQL", "Automated Receipts"],
+    liveLink: "http://ledgerlink-live.eba-npdv9dat.ap-south-1.elasticbeanstalk.com/",
+    sourceLink: "https://github.com/omk44/LedgerLink",
+    imageUrl: "/LedgerLink.png",
+    iconType: "receipt",
+  },
+  {
+    id: "optidoc",
+    title: "OptiDoc",
+    badgeLabel: "OPTIDOC",
+    subtitle: "Hospital & Appointment Platform",
+    desc: "Scalable MERN-stack booking system designed for high-traffic multi-specialist and government hospitals, featuring real-time notifications, an admin staff dashboard, and dedicated doctor portals.",
+    tags: ["MongoDB", "Express.js", "React", "Node.js", "Real-Time"],
+    liveLink: "https://opti-doc-n5wb-9x7zb50yv-omk44s-projects.vercel.app",
+    sourceLink: "https://github.com/omk44/OptiDoc",
+    imageUrl: "/OptiDoc.png",
+    iconType: "hospital",
+  },
 ];
 
-export const research = [
-    {
-        title: "Aegis -- An Integrated System for Automated Vulnerability Scanning",
-        status: "In Progress (Preprint Available)",
-        preprintUrl: "https://share.google/J1qWfh0M01Yl1FIiA",
-        description: "Drafting a comprehensive research paper detailing the architecture and implementation of the Aegis project.",
-        points: [
-            "Currently drafting a comprehensive research paper detailing the architecture and implementation of the Aegis project, specifically focusing on Behavioral Anomaly Detection using Isolation Forest.",
-            "Exploring the effectiveness of deterministic CVSS data mapping and unsupervised machine learning for network anomaly detection."
-        ],
-        icon: "📄"
-    }
+export const techStack = [
+  { name: "C / C++", iconKey: "cpp" },
+  { name: "Python", iconKey: "python" },
+  { name: "C#", iconKey: "csharp" },
+  { name: "Java", iconKey: "java" },
+  { name: "JavaScript", iconKey: "js" },
+  { name: ".NET Core", iconKey: "dotnet" },
+  { name: "Django", iconKey: "django" },
+  { name: "React.js", iconKey: "react" },
+  { name: "Next.js", iconKey: "nextjs" },
+  { name: "Node.js", iconKey: "nodejs" },
+  { name: "PostgreSQL", iconKey: "postgres" },
+  { name: "SQLite", iconKey: "sqlite" },
+  { name: "Redis", iconKey: "redis" },
+  { name: "Docker", iconKey: "docker" },
+  { name: "AI / ML", iconKey: "aiml" },
 ];
 
-export const certificates = [
-    {
-        name: "Programming in Java",
-        issuer: "NPTEL",
-        date: "Jan - April 2025",
-        icon: "☕",
-        link: "/npteljava.pdf" // Put npteljava.pdf in the 'public' folder
-    },
-    {
-        name: "Code Clash 2.0",
-        issuer: "Competition",
-        date: "14th February 2025",
-        icon: "⚔️",
-        link: "/codeclash.png" // Put npteljava.pdf in the 'public' folder
-
-    },
-    {
-        name: "Code Quest",
-        issuer: "GDG Groups",
-        date: "14th December 2024",
-        icon: "💻",
-        link: "/codequest.png"
-    }
-];
-
-export const experiences = [
-    {
-        role: "Software Developer Intern",
-        company: "Arishti DEV",
-        duration: "May 2025 -- Dec 2025 (8 Months)",
-        certificateUrl: "/arishti_intern.pdf",
-        points: [
-            "Engineered the interactive frontend and core logic for Advance Cyber Kiosk Plus, a digital forensic solution used by NFSU to scan mobile devices and USB storage for cyber threats.",
-            "Developed the kiosk application using Qt Framework (QML & C++) and architected real-time, bi-directional client-server communication with a .NET backend utilizing WebSockets.",
-            "Facilitated automated threat analysis modules to identify malicious applications and generate secure, tamper-proof forensic reports for institutional use."
-        ]
-    }
-];
-
-export const education = [
-    {
-        degree: "B.Tech in Computer Engineering",
-        institution: "Dharmsinh Desai University",
-        duration: "Class of 2027 (Currently in 7th Semester)",
-        details: "Current CGPA:8.02. Focusing on software development, full-stack technologies, and machine learning."
-    }
+export const toolsAndPlatforms = [
+  { name: "Linux", iconKey: "linux" },
+  { name: "VS Code", iconKey: "vscode" },
+  { name: "Visual Studio", iconKey: "visualstudio" },
+  { name: "Firebase", iconKey: "firebase" },
+  { name: "Git", iconKey: "git" },
+  { name: "GitHub", iconKey: "github" },
+  { name: "GitLab", iconKey: "gitlab" },
+  { name: "Qt / QML", iconKey: "qt" },
 ];
 
 export const achievements = [
-    {
-        title: "Competitive Programming",
-        platform: "LeetCode & Codechef",
-        desc: "Regularly solving algorithmic problems to strengthen data structures and logical reasoning capabilities.",
-        icon: "💻"
-    }
+  {
+    iconType: "briefcase",
+    title: "Software Developer Intern — Arishti DEV",
+    desc: "Built Advance Cyber Kiosk Plus (Qt/QML + .NET WebSockets), a digital forensic solution deployed for NFSU mobile and USB threat scanning.",
+  },
+  {
+    iconType: "trophy",
+    title: "Competitive Programming — 190+ LeetCode & 2★ CodeChef",
+    desc: "Solved 190+ algorithmic problems on LeetCode and reached a 1513 rating (2★) on CodeChef, sharpening data structures and system thinking.",
+  },
 ];
 
+export const research = [
+  {
+    title:
+      "Aegis: An Integrated System for Automated Vulnerability Scanning and Behavioral Anomaly Detection using Isolation Forest",
+    status: "Published • ECTI Transactions on CIT (Dec 2026)",
+    preprintUrl: "/oms_publication.pdf",
+    description:
+      "Published in ECTI Transactions on Computer and Information Technology (Vol. 21, No. 1 • DOI: 10.37936/ecti-cit.2027211.267946).",
+    points: [
+      "Combines automated device discovery, parallelized NVD CVE matching, and a 12-dimensional behavioral feature vector using Isolation Forest.",
+      "Built on Django, Celery, Redis, and WebSockets for real-time scan monitoring, rolling 5-scan baselines, and automated anomaly alerts.",
+    ],
+  },
+];
+
+export const certificates = [
+  {
+    name: "Programming in Java",
+    issuer: "NPTEL",
+    date: "Jan — April 2025",
+    link: "/npteljava.pdf",
+  },
+  {
+    name: "Code Clash 2.0",
+    issuer: "Competition",
+    date: "14 February 2025",
+    link: "/codeclash.png",
+  },
+  {
+    name: "Code Quest",
+    issuer: "GDG Groups",
+    date: "14 December 2024",
+    link: "/codequest.pdf",
+  },
+];
+
+export const education = {
+  degree: "B.Tech in Computer Engineering",
+  institution: "Dharmsinh Desai University",
+  duration: "Class of 2027 • 8th Semester",
+  cgpa: "8.00 CPI",
+  details:
+    "Focusing on software engineering, full-stack .NET & Python systems, machine learning, and system design.",
+};
+
 export const problemSolving = [
-    {
-        platform: "LeetCode",
-        link: "https://leetcode.com/u/omk34/", // Add your exact LeetCode profile link here
-        solved: "190+", // Update with your exact solved count
-        icon: "💻"
-    },
-    {
-        platform: "CodeChef",
-        link: "https://www.codechef.com/users/omkapadiya4",
-        solved: "1513 Rating (2★)",
-        icon: "⚔️"
-    }
+  {
+    platform: "LeetCode",
+    link: "https://leetcode.com/u/omk34/",
+    stat: "190+ Solved",
+  },
+  {
+    platform: "CodeChef",
+    link: "https://www.codechef.com/users/omkapadiya4",
+    stat: "1513 Rating (2★)",
+  },
 ];
 
 export const hobbies = [
-    { name: "Photography", icon: "📸" },
-    { name: "Traveling", icon: "✈️" },
-    { name: "Reading", icon: "📚" },
-    { name: "Trekking", icon: "🥾" },
-    { name: "Exploring ML Models", icon: "🤖" },
-    { name: "System Design", icon: "⚙️" }
+  "Photography",
+  "Traveling",
+  "Reading",
+  "Trekking",
+  "Exploring ML Models",
+  "System Design",
 ];

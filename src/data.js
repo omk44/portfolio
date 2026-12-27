@@ -55,11 +55,54 @@ export const projects = [
   {
     id: "ledgerlink",
     title: "LedgerLink",
-    badgeLabel: "LEDGERLINK",
-    subtitle: "Smart Shop & Receipt Automation",
-    desc: "Smart handling system for local shops that manages daily customer transactions by scanning unique IDs, tracking balances cleanly, and sending automated email receipts.",
-    tags: [".NET Core", "C#", "MVC", "PostgreSQL", "Automated Receipts"],
-    liveLink: "http://ledgerlink-live.eba-npdv9dat.ap-south-1.elasticbeanstalk.com/",
+    badgeLabel: "LEDGERLINK SAAS",
+    subtitle: "Multi-Tenant Digital Khata & Smart Credit Management SaaS",
+    desc: "Full-stack, multi-tenant business ledger and customer credit management SaaS built for retail and wholesale merchants with a decoupled ASP.NET Core 8.0 REST API, PostgreSQL (EF Core), and React 19 + TypeScript + Tailwind CSS SPA—streamlining QR-based POS billing, credit tracking, festival discounts, and automated SMTP reminders.",
+    highlights: [
+      {
+        label: "Multi-Tenant Isolation",
+        detail:
+          "Shared-database, shared-schema multi-tenancy scoped by a server-verified ShopId (Guid) across all domain entities, ensuring strict tenant data isolation.",
+      },
+      {
+        label: "RBAC & Team Management",
+        detail:
+          "Two-tier Owner & Admin hierarchy with atomic shop onboarding transactions and PostgreSQL-indexed global email uniqueness (IX_Admins_Email).",
+      },
+      {
+        label: "Stateless JWT & Refresh Rotation",
+        detail:
+          "15-min JWT Bearer access tokens paired with SHA-256 hashed Refresh Tokens in HttpOnly cookies, silent 401 refresh, theft/reuse detection, BCrypt hashing, and 5-attempt lockout.",
+      },
+      {
+        label: "QR POS & Auditable Ledger",
+        detail:
+          "Server-side QRCoder (ECCLevel.H) + browser html5-qrcode scanning for instant checkout, preserving UnitPrice/discount snapshots with SetNull referential integrity.",
+      },
+      {
+        label: "Festival Discounts & SMTP Alerts",
+        detail:
+          "Rule-based festival discount engine with server-side checkout verification and MailKit/MimeKit TLS SMTP for payment reminders and password resets.",
+      },
+      {
+        label: "Bento React SPA (i18n & Themes)",
+        detail:
+          "Responsive analytics dashboard with SVG recovery gauge, cashflow chart, printable receipts, 3 live themes (Aurora, Midnight, Sunset), and EN/HI/GU localization.",
+      },
+    ],
+    tags: [
+      "ASP.NET Core 8",
+      "C#",
+      "React 19",
+      "TypeScript",
+      "PostgreSQL",
+      "EF Core",
+      "JWT + Refresh Rotation",
+      "Tailwind CSS",
+      "QRCoder",
+      "MailKit SMTP",
+    ],
+    liveLink: "https://ledger-link-sigma.vercel.app/",
     sourceLink: "https://github.com/omk44/LedgerLink",
     imageUrl: "/LedgerLink.png",
     iconType: "receipt",
@@ -84,6 +127,7 @@ export const techStack = [
   { name: "C#", iconKey: "csharp" },
   { name: "Java", iconKey: "java" },
   { name: "JavaScript", iconKey: "js" },
+  { name: "TypeScript", iconKey: "ts" },
   { name: ".NET Core", iconKey: "dotnet" },
   { name: "Django", iconKey: "django" },
   { name: "React.js", iconKey: "react" },
